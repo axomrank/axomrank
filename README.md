@@ -4,7 +4,7 @@
 
 ▶ **[Open the app](https://axomrank.pages.dev/?utm_source=github&utm_medium=profile)** · works offline · no login needed to start
 🏠 **[Home page](https://axomrank.com/)**: everything AxomRank offers, in one place
-📰 **[Blog](https://axomrank.com/axomrank-blog/?utm_source=github&utm_medium=profile)**: exam analysis built from real papers
+📰 **[Blog](https://blog.axomrank.com/?utm_source=github&utm_medium=profile)**: exam analysis built from real papers
 
 ## Learn
 | Project | What it is |
